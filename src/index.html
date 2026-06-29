@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Berbagi Cerita — aplikasi Single Page Application untuk berbagi cerita lengkap dengan foto dan lokasi pada peta interaktif."
+    />
+    <link rel="shortcut icon" href="/favicon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Berbagi Cerita</title>
+
+    <script type="module" src="/scripts/index.js"></script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
+
+    <header class="app-header">
+      <div class="header-inner container">
+        <a class="brand" href="#/" aria-label="Berbagi Cerita - Beranda">
+          <span class="brand__logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11Z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+          </span>
+          <span>Berbagi Cerita</span>
+        </a>
+
+        <nav id="navigation-drawer" class="nav-drawer" aria-label="Navigasi utama">
+          <ul id="nav-list" class="nav-list"></ul>
+        </nav>
+
+        <button
+          id="drawer-button"
+          class="drawer-toggle"
+          aria-label="Buka menu navigasi"
+          aria-controls="navigation-drawer"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content" class="main-content" tabindex="-1"></main>
+
+    <footer class="app-footer">
+      <div class="container">
+        <p>&copy; 2026 Berbagi Cerita — dibuat dengan Vanilla JS, Vite &amp; Leaflet.</p>
+      </div>
+    </footer>
+  </body>
+</html>

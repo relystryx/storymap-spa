@@ -1,0 +1,7 @@
+/* Style entry point. Imports are ordered from tokens → base → shell →
+   components → page layouts so later rules can rely on earlier ones. */
+@import './variables.css';
+@import './base.css';
+@import './layout.css';
+@import './components.css';
+@import './pages.css';
